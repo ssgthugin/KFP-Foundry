@@ -1,0 +1,23 @@
+{
+  "id": "kfp-roll-bridge",
+  "title": "KFP Character Manager — Roll Bridge",
+  "description": "Connect a same-origin Character Manager tab and deliver KFP-calculated dice results to your Foundry chat.",
+  "version": "0.8.1",
+  "compatibility": {
+    "minimum": "13",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "Kronopolis & the Flat Plane"
+    }
+  ],
+  "esmodules": [
+    "bridge.mjs"
+  ],
+  "styles": [
+    "bridge.css"
+  ],
+  "manifest": "https://rp.klanen.org/foundry/kfp-roll-bridge/module.json",
+  "download": "https://rp.klanen.org/foundry/kfp-roll-bridge/kfp-roll-bridge-v0.8.1.zip"
+}

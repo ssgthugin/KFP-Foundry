@@ -1,0 +1,14 @@
+KFP Roll Bridge v0.8.1 — manifest distribution
+
+Proposed hosting directory: https://rp.klanen.org/foundry/kfp-roll-bridge/
+This is a deployment package, NOT a published release.
+
+Upload module.json and kfp-roll-bridge-v0.8.1.zip to the exact directory above.
+Ensure both can be fetched anonymously by the Foundry server over HTTPS.
+If using a different directory, edit manifest and download in module.json AND the module.json inside the module ZIP so they match the actual URLs.
+
+Install: return to Foundry Setup > Add-on Modules > Install Module, paste https://rp.klanen.org/foundry/kfp-roll-bridge/module.json, click Install. Relaunch world and enable module as GM. Server process need not stop; the active world must be closed first.
+
+Updates: keep the manifest URL stable; publish a versioned archive first, then replace the external manifest with one containing the increased version and new download URL. Keep the internal manifest identical.
+
+The original v0.8.1 code, assets, version, module ID and compatibility declarations are unchanged. Only the two distribution fields are added. Archive integrity and manifest equality were checked; live hosting and Foundry installation were not tested.
